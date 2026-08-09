@@ -1,0 +1,58 @@
+{
+  "_leia_me": [
+    "Gabaritos resolvidos à mão, com a base legal de cada um.",
+    "",
+    "O PDF do Detran marca a resposta certa trocando a fonte para negrito. Duas",
+    "coisas dão errado nisso e são tratadas aqui:",
+    "",
+    "  motivo=ilegivel  — a marcação saiu defeituosa na impressão: nenhuma",
+    "                     alternativa em negrito, ou várias. O normalize.py manda",
+    "                     essas para revisao.csv em vez de adivinhar.",
+    "  motivo=correcao  — o negrito era legível, mas o gabarito impresso está",
+    "                     juridicamente errado. Veio da auditoria completa; o",
+    "                     campo gabarito_do_pdf guarda o valor original.",
+    "",
+    "A letra se refere às alternativas JÁ COMPACTADAS pelo normalize.py, não às",
+    "do PDF (que podem ter buracos). Nada entra aqui sem 'fonte' — é o que",
+    "permite a próxima pessoa conferir em vez de confiar."
+  ],
+
+  "detran": {
+    "6": {
+      "letra": "b",
+      "fonte": "CTB art. 163 c/c art. 162 III — a medida administrativa é retenção do veículo até a apresentação de condutor habilitado, e a jurisprudência é explícita que não cabe reter a CNH. https://ctbdigital.com.br/artigo/art162/",
+      "motivo": "correcao",
+      "gabarito_do_pdf": "d"
+    },
+    "140": {
+      "letra": "b",
+      "fonte": "CTB art. 49 — 'O condutor e os passageiros não deverão abrir a porta do veículo, deixá-la aberta ou descer do veículo sem antes se certificarem de que isso não constitui perigo'. A alternativa (a) é falsa: o art. 57 proíbe ciclomotores nas vias de trânsito rápido.",
+      "motivo": "ilegivel",
+      "defeito": "nenhuma alternativa veio em negrito no PDF"
+    },
+    "184": {
+      "letra": "a",
+      "fonte": "CTB art. 169 — 'Dirigir sem atenção ou sem os cuidados indispensáveis à segurança: Infração – leve; Penalidade – multa'. Confirmado de forma independente pela questão 172 do mesmo PDF, que é a mesma pergunta com o negrito legível e aponta 'Multa'.",
+      "motivo": "ilegivel",
+      "defeito": "as quatro alternativas vieram em negrito no PDF"
+    },
+    "250": {
+      "letra": "b",
+      "fonte": "CTB art. 265 — 'As penalidades de suspensão do direito de dirigir e de cassação do documento de habilitação serão aplicadas por decisão fundamentada da autoridade de trânsito competente, em processo administrativo, assegurado ao infrator amplo direito de defesa'.",
+      "motivo": "ilegivel",
+      "defeito": "alternativas (a) e (b) vieram ambas em negrito; diferem só por negar o direito de defesa"
+    },
+    "279": {
+      "letra": "a",
+      "fonte": "Distância de frenagem é o espaço percorrido após o acionamento do freio até a parada total; distância de parada é a soma reação + frenagem. A questão 274 do mesmo PDF faz a mesma pergunta e responde 'Frenagem'. https://www.portaldotransito.com.br/noticias/mobilidade-e-tecnologia/seguranca/entenda-o-que-e-distancia-de-frenagem/",
+      "motivo": "correcao",
+      "gabarito_do_pdf": "c"
+    },
+    "283": {
+      "letra": "b",
+      "fonte": "CTB art. 163 c/c art. 162 III — mesma base da questão 6, e aqui a alternativa (b) é exatamente 'Retenção de veículo'. https://ctbdigital.com.br/artigo/art162/",
+      "motivo": "correcao",
+      "gabarito_do_pdf": "a"
+    }
+  }
+}
